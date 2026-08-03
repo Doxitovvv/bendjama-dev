@@ -11,9 +11,15 @@
 - ✅ Google AI Professional Certificate *(Completed — Jul 2026)*
 - 📚 Machine Learning Specialization — Andrew Ng (Stanford + DeepLearning.AI) *(In Progress)*
 - 📚 AI Python for Beginners — DeepLearning.AI *(In Progress)*
-
 ---
 
+## 🎓 Education
+
+**Engineer's Degree — Computer Science and Engineering**  
+Université Badji Mokhtar - Annaba | 2025 → 2030  
+Specialization: Artificial Intelligence (from Year 3)
+
+---
 ## 🛠️ Skills
 
 **Languages:** Python · C · C++  
